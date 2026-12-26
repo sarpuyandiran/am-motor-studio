@@ -2,7 +2,7 @@
 # Run on the lab computer: ansys261 ed -ng -RunScriptAndExit maxwell_3d_axial.py
 # Full motor, no symmetry. Torque on magnets + rotor iron at the peak-torque current angle, minus the value at the opposite current.
 import ScriptEnv, json, math, os, time
-HERE=os.path.dirname(os.path.abspath(__file__)) if "__file__" in dir() else "/home/deck/Desktop/AMSTUDIO/checks/ansys"
+HERE=os.path.dirname(os.path.abspath(__file__)) if "__file__" in dir() else "."
 WORK=os.path.expanduser("~/ansys_tmp/amstudio_maxwell")
 if not os.path.isdir(WORK): os.makedirs(WORK)
 log=open(WORK+"/log3d.txt","w")
