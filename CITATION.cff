@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: AM Motor Studio
+version: 0.42.0
+type: software
+license: MIT
+authors:
+  - family-names: Uyandiran
+    given-names: Ali Sarp
+    affiliation: Czech Technical University in Prague, Faculty of Mechanical Engineering
+    orcid: https://orcid.org/0000-0002-9609-1263
+  - family-names: Novák
+    given-names: Martin
+    affiliation: Czech Technical University in Prague, Faculty of Mechanical Engineering
+    orcid: https://orcid.org/0000-0002-2046-8765
