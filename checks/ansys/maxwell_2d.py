@@ -3,7 +3,7 @@
 # Geometry is drawn here from the same dimensions as the tool (cases.json); mesh and solver are Maxwell's own.
 # Torque on magnets + rotor iron at the peak-torque current angle; the value at the opposite current is subtracted to cancel cogging.
 import ScriptEnv, json, math, os, time
-HERE=os.path.dirname(os.path.abspath(__file__)) if "__file__" in dir() else "/home/deck/Desktop/AMSTUDIO/checks/ansys"
+HERE=os.path.dirname(os.path.abspath(__file__)) if "__file__" in dir() else "."
 WORK=os.path.expanduser("~/ansys_tmp/amstudio_maxwell")
 if not os.path.isdir(WORK): os.makedirs(WORK)
 log=open(WORK+"/log2d.txt","w")
