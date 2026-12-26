@@ -30,9 +30,9 @@ The `checks` folder holds the scripts and results used to compare the torque est
 
 See `CITATION.cff`, or use "Cite this repository" on GitHub.
 
-## Authors
+## Author
 
-Ali Sarp Uyandiran and Martin Novák, Department of Instrumentation and Control Engineering, Faculty of Mechanical Engineering, Czech Technical University in Prague.
+Ali Sarp Uyandiran, Department of Instrumentation and Control Engineering, Faculty of Mechanical Engineering, Czech Technical University in Prague. Supervisor: Martin Novák.
 
 ## Licence
 
