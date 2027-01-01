@@ -28,6 +28,8 @@ The `checks` folder holds the scripts and results used to compare the torque est
 
 ## Cite
 
+The version described in the paper is [v0.42.0](https://github.com/sarpuyandiran/am-motor-studio/releases/tag/v0.42.0). Version 0.43.0 changes the layout and appearance only; the calculations are the same.
+
 See `CITATION.cff`, or use "Cite this repository" on GitHub.
 
 ## Author
